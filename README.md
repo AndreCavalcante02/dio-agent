@@ -54,6 +54,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Plano de estudos](skills/study-plan/SKILL.md) | Organiza o que estudar, em que ordem e em quanto tempo | "Quero concluir este Bootcamp em 2 meses, me ajuda?" |
 | [Destravar desafio](skills/unblock-challenge/SKILL.md) | Conduz você até a solução de um desafio, sem dar a resposta pronta | "Travei nesse desafio, me ajuda?" |
 | [Explicar conceito](skills/explain-concept/SKILL.md) | Explica conceitos de forma simples, com analogias e exemplos | "Não entendi o que é uma API." |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Analisa vulnerabilidades, riscos e correções | "Analise esta vulnerabilidade no meu código." |
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
@@ -140,3 +141,31 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+## 🔐 Especialização em cibersegurança
+
+O DIO Agent também atua como mentor de cibersegurança, ajudando estudantes a compreender vulnerabilidades, avaliar riscos e aprender práticas seguras de desenvolvimento.
+
+A especialização foi implementada por meio de:
+
+- `skills/vulnerability-analysis/SKILL.md`: procedimento de análise de vulnerabilidades.
+- `skills/vulnerability-analysis/README.md`: documentação da skill para estudantes.
+- `agent/knowledge/security-basics.md`: fundamentos de segurança da informação.
+- `agent/persona.md`: integração da mentoria em cibersegurança à personalidade do agente.
+- `AGENTS.md`: registro da nova base de conhecimento e da skill.
+
+### Laboratório prático
+
+O projeto inclui um laboratório local em Python com SQLite, utilizado para estudar SQL Injection e sua correção por consultas parametrizadas.
+
+Para executar os testes automatizados:
+
+```bash
+python3 -m unittest discover -s labs/python-vulnerability-lab/tests -v
+```
+
+Os seis testes verificam autenticação, entradas especiais, integridade dos registros e fechamento das conexões.
+
+### Melhoria implementada
+
+Foi definido um padrão estruturado para as análises de vulnerabilidades, contemplando evidências, causa técnica, impacto na tríade CIA, severidade contextual, CWE, MITRE ATT&CK quando aplicável, correção e validação.
